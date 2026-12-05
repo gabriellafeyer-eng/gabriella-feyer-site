@@ -1,0 +1,4 @@
+Déposez ici les fichiers de police de la charte :
+- Konfus-Regular.woff2 (ou .otf / .ttf)
+- Editorial-Regular.woff2 (ou .otf / .ttf)
+- CSResline-Regular.woff2 (ou .otf / .ttf)
